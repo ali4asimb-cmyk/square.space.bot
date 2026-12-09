@@ -750,3 +750,4 @@ date,time,symbol,direction,status,error
 2026-12-07,22:49,FF,SHORT,SUCCESS,
 2026-12-08,07:57,FF,SHORT,SUCCESS,
 2026-12-08,20:15,EDEN,,GEMINI_FAILED,All Gemini keys failed: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AQ.Ab8RN6LlqqWc9S3bh7XmIBj3qJunjWQZ1
+2026-12-09,04:53,EDEN,LONG,SUCCESS,
